@@ -48,7 +48,7 @@ export default function Header() {
     <header className={scrolled ? 'site-header is-scrolled' : 'site-header'}>
       <div className="container header-inner">
         <NavLink className="brand" to="/" aria-label="Essence of Earth home" onClick={() => setOpen(false)}>
-          <img src="/images/company_logo.png" alt="" />
+          <img src="/Essence Of Earth/Company Logo/company_logo.png" alt="" />
           <span className="brand-name">Essence of Earth</span>
         </NavLink>
         <nav id="primary-navigation" className={open ? 'nav nav-open' : 'nav'} aria-label="Primary navigation">

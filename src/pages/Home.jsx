@@ -3,12 +3,12 @@ import { products } from '../data/products'
 import ProductImage from '../components/ProductImage'
 
 const categories = [
-  ['Soaps', 'catalog/soap-avocardo.jpg'],
-  ['Cold Processed', 'catalog/cold-lavender-cp.jpg'],
-  ['Candles', 'catalog/candles-candle-rose.jpg'],
-  ['Lip Balm', 'catalog/lip-balm-beetroot.jpg'],
-  ['Body Scrub', 'catalog/body-scrub-coffee-scrub.jpg'],
-  ['Body Butter', 'catalog/body-butter-rose.jpg'],
+  ['Soaps', 'Essence Of Earth/Soap/Avocardo soap.jpg'],
+  ['Cold Processed', 'Essence Of Earth/Cold Prosseced/Lavender/Lavender CP .JPG'],
+  ['Candles', 'Essence Of Earth/Candles/rose candle/Candle Rose.JPG'],
+  ['Lip Balm', 'Essence Of Earth/Lib bam/Beetroot lipbalm.jpg'],
+  ['Body Scrub', 'Essence Of Earth/Body Scrub/Coffee Scrub.jpg'],
+  ['Body Butter', 'Essence Of Earth/body butter/Rose/Body Butter bar.JPG'],
 ]
 
 export default function Home() {
@@ -25,7 +25,7 @@ export default function Home() {
           </div>
           <img
             className="hero-image"
-            src="/images/home.png"
+            src="/Essence Of Earth/other images/home.png"
             alt="Essence of Earth collection"
           />
         </div>
@@ -38,7 +38,7 @@ export default function Home() {
           <div className="category-grid">
             {categories.map(([name, image]) => (
               <Link className="category-card" key={name} to={`/shop?category=${encodeURIComponent(name)}`}>
-                {image ? <img src={`/images/${image}`} alt="" loading="lazy" /> : <div className="image-placeholder"><span>Image coming soon</span></div>}
+                {image ? <img src={`/${image}`} alt="" loading="lazy" /> : <div className="image-placeholder"><span>Image coming soon</span></div>}
                 <span>{name}</span>
               </Link>
             ))}
