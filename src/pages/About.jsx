@@ -1,10 +1,12 @@
+import { photoUrl } from '../assets'
+
 export default function About() {
   return (
     <main>
       <section className="page-heading"><div className="container"><p className="eyebrow">About us</p><h1>Essence of Earth</h1></div></section>
       <section className="section about-story">
         <div className="container story-grid">
-          <img src="/images/IMG_3839.jpg" alt="Handcrafted soap-making process" loading="lazy" />
+          <img src={photoUrl('images/IMG_3839.jpg')} alt="Handcrafted soap-making process" loading="lazy" />
           <div>
             <p className="eyebrow">Why it began</p>
             <p>making gentle products for family,wanting to avoid harsh chemicals, or turning a passion into a craft</p>
@@ -23,8 +25,8 @@ export default function About() {
           <p className="eyebrow">Behind the scenes</p>
           <h2>In the making</h2>
           <div className="process-grid">
-            <img src="/images/IMG_3838.jpg" alt="Behind the scenes of handmade products" loading="lazy" />
-            <img src="/images/IMG_3840.jpg" alt="Handcrafted products and process" loading="lazy" />
+            <img src={photoUrl('images/IMG_3838.jpg')} alt="Behind the scenes of handmade products" loading="lazy" />
+            <img src={photoUrl('images/IMG_3840.jpg')} alt="Handcrafted products and process" loading="lazy" />
           </div>
         </div>
       </section>

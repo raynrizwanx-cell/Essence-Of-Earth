@@ -1,14 +1,15 @@
 import { Link } from 'react-router-dom'
 import { products } from '../data/products'
 import ProductImage from '../components/ProductImage'
+import { photoUrl } from '../assets'
 
 const categories = [
-  ['Soaps', 'Essence Of Earth/Soap/Avocardo soap.jpg'],
-  ['Cold Processed', 'Essence Of Earth/Cold Prosseced/Lavender/Lavender CP .JPG'],
-  ['Candles', 'Essence Of Earth/Candles/rose candle/Candle Rose.JPG'],
-  ['Lip Balm', 'Essence Of Earth/Lib bam/Beetroot lipbalm.jpg'],
-  ['Body Scrub', 'Essence Of Earth/Body Scrub/Coffee Scrub.jpg'],
-  ['Body Butter', 'Essence Of Earth/body butter/Rose/Body Butter bar.JPG'],
+  ['Soaps', photoUrl('Essence Of Earth/Soap/Avocardo soap.jpg')],
+  ['Cold Processed', photoUrl('Essence Of Earth/Cold Prosseced/Lavender/Lavender CP .JPG')],
+  ['Candles', photoUrl('Essence Of Earth/Candles/rose candle/Candle Rose.JPG')],
+  ['Lip Balm', photoUrl('Essence Of Earth/Lib bam/Beetroot lipbalm.jpg')],
+  ['Body Scrub', photoUrl('Essence Of Earth/Body Scrub/Coffee Scrub.jpg')],
+  ['Body Butter', photoUrl('Essence Of Earth/body butter/Rose/Body Butter bar.JPG')],
 ]
 
 export default function Home() {
@@ -25,7 +26,7 @@ export default function Home() {
           </div>
           <img
             className="hero-image"
-            src="/Essence Of Earth/other images/home.png"
+            src={photoUrl('Essence Of Earth/other images/home.png')}
             alt="Essence of Earth collection"
           />
         </div>
@@ -38,7 +39,7 @@ export default function Home() {
           <div className="category-grid">
             {categories.map(([name, image]) => (
               <Link className="category-card" key={name} to={`/shop?category=${encodeURIComponent(name)}`}>
-                {image ? <img src={`/${image}`} alt="" loading="lazy" /> : <div className="image-placeholder"><span>Image coming soon</span></div>}
+                {image ? <img src={image} alt="" loading="lazy" /> : <div className="image-placeholder"><span>Image coming soon</span></div>}
                 <span>{name}</span>
               </Link>
             ))}
@@ -66,7 +67,7 @@ export default function Home() {
 
       <section className="story-section">
         <div className="container story-grid">
-          <img src="/images/IMG_3838.jpg" alt="Essence of Earth handmade process" loading="lazy" />
+          <img src={photoUrl('images/IMG_3838.jpg')} alt="Essence of Earth handmade process" loading="lazy" />
           <div>
             <p className="eyebrow">Our story</p>
             <h2>Making gentle products for family</h2>
